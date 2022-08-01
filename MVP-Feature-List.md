@@ -1,4 +1,4 @@
-# MVP Feature List
+# AirBnB Clone
 This web application will be a clone of AirBnB (still thinking of a good name). Users will have the ability to post listing from around the world to share their local experience. Users will have the ability to review listings that have been posted.
 
 [//]: # (Bonus Blurb:
