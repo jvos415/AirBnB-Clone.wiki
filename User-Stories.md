@@ -22,4 +22,7 @@
 * U: As a logged in user, a user can update recently booked listings
 * D: As a logged in user, a user can remove a listing from their booked listings
 
-# BONUS:Comments
+# BONUS
+- Search
+- AWS for uploading an avatar and for listing images
+- Google maps to see where the listing is
