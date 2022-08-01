@@ -35,4 +35,10 @@ Discussion of two features that show off the technical abilities used to build t
 Discussion of both challenges faced and how the challenges were overcome.
 Code snippets to highlight the best code.
 
+6. Bonus Features
+Users will have the ability to book listings posted by other users.
+Users will have the ability to search listings using categories or a search bar.
+User will have the ability to use AWS to upload an avatar image or upload listings images.
+User will have the ability to view their posted listings or booked listings on google maps.
+
 
