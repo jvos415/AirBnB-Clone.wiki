@@ -17,5 +17,5 @@ U: As a logged in user, a user can update recently booked listings
 D: As a logged in user, a user can remove a listing from their booked listings
 
 BONUS:
-# Comments
-# Reviews
+ - Comments
+ - Reviews
