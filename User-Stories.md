@@ -10,12 +10,16 @@
 * U: As a logged in user, a user can update a listing that they had previously posted
 * D: As a logged in user, a user can delete a listing that they had previously posted
 
-# Bookings
+# Reviews
 * C: As a logged in user, a user can book a listing
 * R: As a logged in user, a user can view recent listing and previous trips
 * U: As a logged in user, a user can update recently booked listings
 * D: As a logged in user, a user can remove a listing from their booked listings
 
-BONUS:
- - Comments
- - Reviews
+# BONUS: Bookings
+* C: As a logged in user, a user can book a listing
+* R: As a logged in user, a user can view recent listing and previous trips
+* U: As a logged in user, a user can update recently booked listings
+* D: As a logged in user, a user can remove a listing from their booked listings
+
+# BONUS:Comments
