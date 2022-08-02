@@ -1,6 +1,7 @@
 # User
 * C: A user has the ability to sign up and create a new account
 * R: A user has the ability to visit their account and view information
+
 [//]: # (* U: A user has the ability to edit their account information through the account page)
 [//]: # (* D: A user has the ability to delete their account from the accounts page)
 
