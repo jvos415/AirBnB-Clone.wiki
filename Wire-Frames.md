@@ -6,5 +6,6 @@
 
 
 # Listings Page:
-
+![Screen Shot 2022-08-01 at 7 36 55 PM](https://user-images.githubusercontent.com/98001418/182279759-ffede3b4-8395-4154-8843-b6022016f65f.png)
+![Screen Shot 2022-08-01 at 7 37 19 PM](https://user-images.githubusercontent.com/98001418/182279770-6c65c97e-950a-46ab-974a-8883e69f08fb.png)
 
