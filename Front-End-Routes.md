@@ -3,14 +3,32 @@
 * Route "/"
 * Method "GET"
 
-# Post A Listing
-
 * Route "/"
 * Method "POST"
 
 # Individual Listing Page
 
-* Route "listings/:listingId"
+* Route "/listings/:listingId"
+* Method "GET"
+
+# Listig Images Page
+
+* Route "/listings/:listingId/images"
+* Method "GET"
+
+# My Listings Page
+
+* Route "/my-listings"
+* Method "GET"
+
+# Trips Page
+
+* Route "/trips"
+* Method "GET"
+
+# Wishlist Page
+
+* Route "/wishlist"
 * Method "GET"
 
 # 404 Page
