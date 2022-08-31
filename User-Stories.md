@@ -20,8 +20,9 @@
 # Bookings
 * C: As a logged in user, a user can book a listing
 * R: As a logged in user, a user can view upcoming trips (upcoming bookings)
-[//]: # (* U: As a logged in user, a user can update recently booked listings)
 * D: As a logged in user, a user can cancel a booking
+
+[//]: # (* U: As a logged in user, a user can update recently booked listings)
 
 # Wishlist
 * C: As a logged in user, a user can add a listing, that is not their own, to their wishlist
