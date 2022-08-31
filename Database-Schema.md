@@ -1,2 +1,1 @@
-<img width="697" alt="Screen Shot 2022-08-02 at 8 38 33 AM" src="https://user-images.githubusercontent.com/98001418/182415204-03f300b5-d1a3-4c7d-9786-7e0ee3e78766.png">
-
+<img width="818" alt="new-database-schema" src="https://user-images.githubusercontent.com/98001418/187592090-d9f8ee2b-77b4-4c72-8563-3a55509f52a8.png">
